@@ -101,12 +101,13 @@ jupyter notebook
 
 ## ⚠ Kaggle API Setup (Important)
 
-If downloading the dataset using Kaggle API:
+This project requires downloading datasets from Kaggle.
 
--   Do NOT upload your `kaggle.json` file to GitHub.
--   The file contains private API credentials.
+### How to Configure Kaggle API
 
-### Secure Kaggle Setup
+1.  Download `kaggle.json` from your Kaggle account.
+2.  Create a `.kaggle` folder in your home directory.
+3.  Move the file:
 
 ``` bash
 mkdir ~/.kaggle
