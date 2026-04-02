@@ -69,13 +69,8 @@ The system performs:
 
     Sentiment_Analysis_IMDB_LSTM/
     │
-    ├── notebooks/
-    │   └── imdb_lstm.ipynb
-    │
-    ├── data/
-    │   └── (IMDB dataset)
-    │
-    ├── requirements.txt
+    ├──Sentiment-Analysis-on-IMDB-Reviews-with-LSTM-Deep-Learning
+    ├── LICENSE
     ├── README.md
     └── .gitignore
 
